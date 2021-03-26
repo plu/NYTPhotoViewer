@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = "NYTPhotoViewer"
-  s.version          = "3.0.0"
+  s.version          = "5.0.5"
 
   s.description      = <<-DESC
                        NYTPhotoViewer is a slideshow and image viewer that includes double tap to zoom, captions, support for multiple images, interactive flick to dismiss, animated zooming presentation, and more.
@@ -12,20 +12,20 @@ Pod::Spec.new do |s|
   s.license          = { :type => 'Apache 2.0' }
   s.source           = { :git => "https://github.com/NYTimes/NYTPhotoViewer.git", :tag => s.version.to_s }
 
-  s.platform     = :ios, '8.0'
+  s.platform     = :ios, '9.0'
   s.requires_arc = true
 
   s.subspec 'Core' do |ss|
-    ss.ios.resource_bundle = { s.name => ['NYTPhotoViewer/NYTPhotoViewer.bundle/*'] }
+    ss.ios.resource_bundle = { s.name => ['NYTPhotoViewer/Media.xcassets'] }
     ss.source_files = 'NYTPhotoViewer/**/*.{h,m,swift}'
     ss.frameworks = 'UIKit', 'Foundation'
   end
 
   s.subspec 'AnimatedGifSupport' do |ss|
-    ss.xcconfig = { 'GCC_PREPROCESSOR_DEFINITIONS' => 'ANIMATED_GIF_SUPPORT=1'}
-
+    ss.xcconfig = { 'GCC_PREPROCESSOR_DEFINITIONS' => 'ANIMATED_GIF_SUPPORT=1' }
     ss.dependency 'NYTPhotoViewer/Core'
-    ss.dependency 'FLAnimatedImage', '~> 1.0.12'
+    ss.dependency 'PINRemoteImage/iOS'
+    ss.dependency 'PINRemoteImage/PINCache'
   end
 
 end

@@ -43,10 +43,6 @@ ocunit.xml
 *.xcbkptlist
 *.xcsettings
 
-# bootstrap script
-Vendor/bundle/
+Examples/vendor/bundle/
 .bundle/
-bin/
-
-# Carthage
-Carthage/Build
+Pods/
