@@ -11,13 +11,9 @@ let package = Package(
             name: "NYTPhotoViewer",
             targets: ["NYTPhotoViewer"]),
     ],
-    dependencies: [
-        .package(url: "https://github.com/pinterest/PINRemoteImage.git", from: "3.0.1")
-    ],
     targets: [
         .target(
             name: "NYTPhotoViewer",
-            dependencies: ["PINRemoteImage"],
             path: "NYTPhotoViewer"),
     ]
 )
