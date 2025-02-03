@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata: 
+ name: NYTPhotoViewer
+ description: "Responsible teams: @ios"
+ tags: 
+  - Objective-C
+  - Ruby
+  - Shell
+  - Swift
+spec: 
+ type: service
+ lifecycle: not_defined
+ owner: iOS
