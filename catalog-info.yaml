@@ -11,4 +11,4 @@ metadata:
 spec: 
  type: service
  lifecycle: not_defined
- owner: iOS
+ owner: ios
